@@ -14,6 +14,9 @@ MQ-04 modules,
 MQ-136,
 
 BMP280 .
+WORKING MACHANISM :
+
+After sensors installed in the arm of rover record the readings of gas in sewer (for this prototype an enclosed tunnel made with cardboards ) these readings will be processed by the arduino R3 SMD onboard (brain) and if readings are within safe limits it will glow green light and if readings are higher then safe limits red light will glow and the operators will start the ventillation fan . And while taking readings by sensors and while proccessing all readings yellow light will glow .
 
 PURPOSE :
 
@@ -25,7 +28,7 @@ And ofcourse canarover will not enter an actuall sewer for testing rather I will
 
 WHY I MADE IT ?
 
-In india cleaning sewers manually by an human is very common and in most cases workers die because of toxic gas they have inhale for such a long time so I tought to find a solution to this problem then I came up with this idea ,although my rover is not first rover to be made for this purpose but i think that I should  even try to make one . 
+In india cleaning sewers manually by a human is very common and in most cases workers die because of toxic gas they have inhale for such a long time so I tought to find a solution to this problem then I came up with this idea ,although my rover is not first rover to be made for this purpose but i think that I should  even try to make one . 
 
 Here is screenshots of 3D model of this rover :
 
