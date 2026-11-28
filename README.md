@@ -1,18 +1,19 @@
 # canarover-
 A rover for worker working in sewers .
-<img width="1920" height="1080" alt="Screenshot 2026-11-18 233348" src="https://github.com/user-attachments/assets/746dc759-537f-48cd-ab99-c1d9d4035ee9" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 223228" src="https://github.com/user-attachments/assets/a3372b4e-3ca7-4e9b-a609-774ea543b005" />
+
 
 This project is aimed to make an experimental rover that can measure levels of harmful gases in any sewer before workers enter in it and if the levels of gases is high it would automatically start the fan installed in sewers .
-It uses different sensors such as :
-MQ-04 modules,
 
-DFRobot Gravity I2C oxygen sensor (SEN0322),
+NOTE: Also this is a prototype and cannot measure oxygen and carbon dioxide or can be tested in real sewers .
+
+It uses different sensors such as :
+
+MQ-04 modules,
 
 MQ-136,
 
-BME280,
-
-MH-Z19B or C, 0 to 10,000 ppm version,
+BMP280 .
 
 PURPOSE :
 
@@ -28,7 +29,9 @@ In india cleaning sewers manually by an human is very common and in most cases w
 
 Here is screenshots of 3D model of this rover :
 
-<img width="1920" height="1080" alt="Screenshot 2026-11-19 185936" src="https://github.com/user-attachments/assets/edf0cce5-21f1-494a-a154-09e89f67234c" />
+<img width="1920" height="1078" alt="Screenshot 2026-11-28 223438" src="https://github.com/user-attachments/assets/456911d3-b42f-4c1e-a8ef-68ad21fa08a0" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-28 223151" src="https://github.com/user-attachments/assets/050dbe35-83ba-4c6a-b122-1267242810f7" />
+
 
 And here is link to my CAD model:
-https://cad.onshape.com/documents/1b7780c68fd2810e81bc9ca3/w/b5483dfb1464f8a70e1c5107/e/dc1e1bf72f1df7b90567e841?renderMode=0&uiState=6b04651149034aba0768429e
+https://cad.onshape.com/documents/1b7780c68fd2810e81bc9ca3/w/b5483dfb1464f8a70e1c5107/e/dc1e1bf72f1df7b90567e841?renderMode=0&uiState=6b0b09def5d9b12dee7af5e1
