@@ -19,6 +19,7 @@ BMP280 .
 
 WORKING MACHANISM :
 
+With the ESP-32 cam module installed in front part of rover the handler of rover will drive it to sewer (enclosed tunnel of cardboard) and their it will be exposed to toxic gases in controlled manner and it takes its readings .
 After sensors installed in the arm of rover record the readings of gas in sewer (for this prototype an enclosed tunnel made with cardboards ) these readings will be processed by the arduino R3 SMD onboard (brain) and if readings are within safe limits it will glow green light and if readings are higher then safe limits red light will glow and the operators will start the ventillation fan . And while taking readings by sensors and while proccessing all readings yellow light will glow .
 
 PURPOSE :
