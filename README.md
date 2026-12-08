@@ -1,6 +1,8 @@
 # canarover-
 A rover for worker working in sewers .
-<img width="1920" height="1080" alt="Screenshot 2026-11-28 223228" src="https://github.com/user-attachments/assets/a3372b4e-3ca7-4e9b-a609-774ea543b005" />
+<img width="1591" height="862" alt="Screenshot 2026-12-08 224455" src="https://github.com/user-attachments/assets/d0a48eb4-f957-4538-9284-bd4b4776aff2" />
+
+
 
 
 This project is aimed to make an experimental rover that can measure levels of harmful gases in any sewer before workers enter in it and if the levels of gases is high it would automatically start the fan installed in sewers .
@@ -15,12 +17,12 @@ MQ-136,
 
 MQ-135,
  
-BMP280 .
+DHT-11.
 
 WORKING MACHANISM :
 
-With the ESP-32 cam module installed in front part of rover the handler of rover will drive it to sewer (enclosed tunnel of cardboard) and their it will be exposed to toxic gases in controlled manner and it takes its readings .
-After sensors installed in the arm of rover record the readings of gas in sewer (for this prototype an enclosed tunnel made with cardboards ) these readings will be processed by the arduino R3 SMD onboard (brain) and if readings are within safe limits it will glow green light and if readings are higher then safe limits red light will glow and the operators will start the ventillation fan . And while taking readings by sensors and while proccessing all readings yellow light will glow .
+The handler of rover will drive it to sewer (enclosed tunnel of cardboard) and their it will be tested by using senitizer because using hydrogen sulphide is really dengrous and toxic , while the reason not to use 99% isopropyle alchohol because it is not available to a student in my area and it takes its readings .
+After sensors installed in the arm of rover record the readings of gas in sewer (for this prototype an enclosed tunnel made with cardboards ) these readings will be processed by the arduino R3 SMD onboard (brain) and if readings are within safe limits it will glow green light and if readings are higher then safe limits red light will glow and buzzer will go high and the operators gets a signle to start the ventillation fan . Also first 3 minutes sensors will get warm and take readings of normal safe air around then will proceed to check harmful air in tunnel , and while sensors are getting warm a yellow or white light can glow to indicate that .
 
 PURPOSE :
 
@@ -35,9 +37,8 @@ WHY I MADE IT ?
 In india cleaning sewers manually by a human is very common and in most cases workers die because of toxic gas they have inhale for such a long time so I tought to find a solution to this problem then I came up with this idea ,although my rover is not first rover to be made for this purpose but i think that I should  even try to make one . 
 
 Here is screenshots of 3D model of this rover :
-
-<img width="1920" height="1078" alt="Screenshot 2026-11-28 223438" src="https://github.com/user-attachments/assets/456911d3-b42f-4c1e-a8ef-68ad21fa08a0" />
-<img width="1920" height="1080" alt="Screenshot 2026-11-28 223151" src="https://github.com/user-attachments/assets/050dbe35-83ba-4c6a-b122-1267242810f7" />
+<img width="1007" height="863" alt="Screenshot 2026-12-08 224417" src="https://github.com/user-attachments/assets/f8409814-b445-4f68-9055-95a6cfb49759" />
+<img width="1387" height="835" alt="Screenshot 2026-12-08 224353" src="https://github.com/user-attachments/assets/b83e8ee3-0bec-4ca8-8655-730d4ccceab9" />
 
 
 And here is link to my CAD model:
