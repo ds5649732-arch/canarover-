@@ -24,6 +24,12 @@ WORKING MACHANISM :
 The handler of rover will drive it to sewer (enclosed tunnel of cardboard) and their it will be tested by using senitizer because using hydrogen sulphide is really dengrous and toxic , while the reason not to use 99% isopropyle alchohol because it is not available to a student in my area and it takes its readings .
 After sensors installed in the arm of rover record the readings of gas in sewer (for this prototype an enclosed tunnel made with cardboards ) these readings will be processed by the arduino R3 SMD onboard (brain) and if readings are within safe limits it will glow green light and if readings are higher then safe limits red light will glow and buzzer will go high and the operators gets a signle to start the ventillation fan . Also first 3 minutes sensors will get warm and take readings of normal safe air around then will proceed to check harmful air in tunnel , and while sensors are getting warm a yellow or white light can glow to indicate that .
 
+<img width="1600" height="1204" alt="WhatsApp Image 2026-12-09 at 9 43 15 PM" src="https://github.com/user-attachments/assets/092c705e-c0d6-4381-87a4-3b6e2213d67a" />
+
+
+<img width="980" height="1600" alt="WhatsApp Image 2026-12-09 at 9 45 56 PM" src="https://github.com/user-attachments/assets/012241d9-473e-479b-9f0b-c22f9d9f4b5f" />
+
+
 PURPOSE :
 
 This project has a very simple purpose to make a simple experimental rover that can measure levels of harmful gases in sewers before workers enter it and if it comes above safe limit set in rover it will raise alarm and start an exhaust fan installed near manhole to create ventilation in sewer . 
@@ -43,3 +49,7 @@ Here is screenshots of 3D model of this rover :
 
 And here is link to my CAD model:
 https://cad.onshape.com/documents/1b7780c68fd2810e81bc9ca3/w/b5483dfb1464f8a70e1c5107/e/dc1e1bf72f1df7b90567e841?renderMode=0&uiState=6b0b09def5d9b12dee7af5e1
+
+Wiring of this project is very simple and to power sensors and driving motors different power sources are used to make things even simpler .
+
+<img width="7192" height="4542" alt="canarover-wiring-png" src="https://github.com/user-attachments/assets/5abd3bcb-c05f-4377-a4b2-dd2e2a32fa09" />
