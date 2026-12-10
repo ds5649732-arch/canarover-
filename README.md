@@ -5,7 +5,7 @@ A rover for worker working in sewers .
 
 
 
-This project is aimed to make an experimental rover that can measure levels of harmful gases in any sewer before workers enter in it and if the levels of gases is high it would automatically start the fan installed in sewers .
+This project is aimed to make an experimental rover that can measure levels of harmful gases in any sewer before workers enter in it and if the levels of gases is high it would raise an alarm to start the fan installed in sewers .
 
 NOTE: Also this is a prototype and cannot measure oxygen and carbon dioxide or can be tested in real sewers .
 
@@ -21,7 +21,7 @@ DHT-11.
 
 WORKING MACHANISM :
 
-The handler of rover will drive it to sewer (enclosed tunnel of cardboard) and their it will be tested by using senitizer because using hydrogen sulphide is really dengrous and toxic , while the reason not to use 99% isopropyle alchohol because it is not available to a student in my area and it takes its readings .
+The handler of rover will drive it to sewer (enclosed tunnel of thermocol) and their it will be tested by using senitizer because using hydrogen sulphide is really dengrous and toxic , while the reason not to use 99% isopropyle alchohol because it is not available to a student in my area and it takes its readings .
 After sensors installed in the arm of rover record the readings of gas in sewer (for this prototype an enclosed tunnel made with cardboards ) these readings will be processed by the arduino R3 SMD onboard (brain) and if readings are within safe limits it will glow green light and if readings are higher then safe limits red light will glow and buzzer will go high and the operators gets a signle to start the ventillation fan . Also first 3 minutes sensors will get warm and take readings of normal safe air around then will proceed to check harmful air in tunnel , and while sensors are getting warm a yellow or white light can glow to indicate that .
 
 <img width="1600" height="1204" alt="WhatsApp Image 2026-12-09 at 9 43 15 PM" src="https://github.com/user-attachments/assets/092c705e-c0d6-4381-87a4-3b6e2213d67a" />
@@ -29,6 +29,8 @@ After sensors installed in the arm of rover record the readings of gas in sewer 
 
 <img width="980" height="1600" alt="WhatsApp Image 2026-12-09 at 9 45 56 PM" src="https://github.com/user-attachments/assets/012241d9-473e-479b-9f0b-c22f9d9f4b5f" />
 
+
+<img width="1600" height="1204" alt="WhatsApp Image 2026-12-10 at 4 52 51 PM" src="https://github.com/user-attachments/assets/e9b8cd90-f9cc-473d-80cc-0b2587721952" />
 
 PURPOSE :
 
@@ -50,6 +52,8 @@ Here is screenshots of 3D model of this rover :
 And here is link to my CAD model:
 https://cad.onshape.com/documents/1b7780c68fd2810e81bc9ca3/w/b5483dfb1464f8a70e1c5107/e/dc1e1bf72f1df7b90567e841?renderMode=0&uiState=6b0b09def5d9b12dee7af5e1
 
-Wiring of this project is very simple and to power sensors and driving motors different power sources are used to make things even simpler .
+Wiring of this project is very simple,and to power sensors and driving motors different power sources are used to make things even simpler .
 
 <img width="7192" height="4542" alt="canarover-wiring-png" src="https://github.com/user-attachments/assets/5abd3bcb-c05f-4377-a4b2-dd2e2a32fa09" />
+
+Here is also a catch that to make this rover I had used claude in some parts of my code because I could not understand how to write code for sensor so I used claude to understand that part and writing the code .
